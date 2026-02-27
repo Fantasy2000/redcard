@@ -1,0 +1,5 @@
+{
+  "name": "RedNote AI Gen",
+  "description": "AI-powered Xiaohongshu card generator that mimics the native app experience. Generates SVG visuals and copywriting.",
+  "requestFramePermissions": []
+}
